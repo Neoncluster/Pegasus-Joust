@@ -1,0 +1,3 @@
+19401 bytes $5000-$9BC8, 748 distinct source patterns, 27 static UDGs + 60 actor slots, CRC32 3BEF4CF1
+PASS: source sprite reconstruction for every frame/phase; all screen addresses bounded; all machine-code label fixups resolved.
+PASS opcode harness: 1,526,097 instructions; startup, movement/flap, score carry, combat, egg collection, death, restart and 350 frames; 6,081 stub PCG uploads. Hardware timing and ROM behaviour NOT tested.

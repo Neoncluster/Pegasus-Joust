@@ -1,0 +1,10 @@
+PASS: byte-for-byte rebuild 27648 bytes; SHA256 fa13564b5fd279b1ba31f4ecddba8a5c6cb3dc7b3797cc9dea6a3a02c3644563
+Running test_joust_v033s.py
+Initial illegal cache-slot bytes, r: 38 s: 0
+Cache allocation: 0xa7a6 0xd -> 0xd8 in r
+Cache allocation: 0xa7a6 0x0 -> 0xd8 in s
+Running test_joust_v033s_features.py
+Grace: 24 updates maximum; ends at x<96 or x>=128 or y<168; rise starts with invulnerability
+All four popup values render exactly and restore; 18-update duration
+240 mixed-effect frames; tile-buffer and persistent code bounds pass; existing overflow frames: 7
+PASS: both regression suites completed.
